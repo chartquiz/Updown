@@ -1,24 +1,24 @@
 {
-  "lastUpdatedAt": "2026-12-03T21:12:16.549098+00:00",
+  "lastUpdatedAt": "2026-12-04T11:05:36.240009+00:00",
   "snapshots": [
     {
-      "createdAt": "2026-12-04T06:03:56.381404+09:00",
+      "createdAt": "2026-12-04T19:43:44.632538+09:00",
       "id": 198,
       "mode": "live",
       "payload": {
         "audit": {
-          "createdAt": "2026-12-04T06:03:56.381404+09:00",
+          "createdAt": "2026-12-04T19:43:44.632538+09:00",
           "createdAtTimezone": "Asia/Seoul",
-          "gitCommit": "2c8a842e432147e4733f78d140221b7712483072",
+          "gitCommit": "b8f8f321fb2b3919ef25df0955ac0a341e8a8d84",
           "gitDirty": true,
           "modelVersion": "stock-recommender/0.1.0",
-          "runId": "47202593249"
+          "runId": "47318608276"
         },
         "benchmarks": [
           {
             "priceAnchor": {
               "currency": "USD",
-              "latestClose": 739.27001953125,
+              "latestClose": 739.1799926757812,
               "latestCloseDate": "2026-12-03",
               "source": "Yahoo Finance",
               "stale": false
@@ -38,16 +38,16 @@
           {
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 5348.85986328125,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 5241.5498046875,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "ticker": "^KS11"
           }
         ],
-        "createdAt": "2026-12-04T06:03:56.381404+09:00",
-        "createdAtDisplay": "2026-12-04 06:03:56",
+        "createdAt": "2026-12-04T19:43:44.632538+09:00",
+        "createdAtDisplay": "2026-12-04 19:43:44",
         "createdAtTimezone": "Asia/Seoul",
         "longTermCandidates": [
           {
@@ -56,16 +56,33 @@
             "name": "삼양식품",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 1282000.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 1263000.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 69.6,
+            "score": 65.7,
             "targetWeightPct": 0.0,
             "ticker": "003230.KS"
+          },
+          {
+            "decisionGrade": "관심",
+            "maxWeightPct": 6.0,
+            "name": "SK하이닉스",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 1253000.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 56.5,
+            "targetWeightPct": 4.0,
+            "ticker": "000660.KS"
           },
           {
             "decisionGrade": "제외",
@@ -73,32 +90,32 @@
             "name": "코웨이",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 97800.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 99600.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Watch",
             "riskLevel": "중간",
-            "score": 59.2,
+            "score": 55.3,
             "targetWeightPct": 0.0,
             "ticker": "021240.KS"
           },
           {
-            "decisionGrade": "관심",
-            "maxWeightPct": 6.0,
+            "decisionGrade": "관망",
+            "maxWeightPct": 3.0,
             "name": "가온전선",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 268500.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 252000.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 58.8,
-            "targetWeightPct": 4.0,
+            "score": 54.2,
+            "targetWeightPct": 0.0,
             "ticker": "000500.KS"
           },
           {
@@ -107,16 +124,33 @@
             "name": "아시아나항공",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 8260.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 8250.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 58.1,
+            "score": 54.2,
             "targetWeightPct": 0.0,
             "ticker": "020560.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "하림지주",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 11180.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 54.2,
+            "targetWeightPct": 0.0,
+            "ticker": "003380.KQ"
           },
           {
             "decisionGrade": "제외",
@@ -124,14 +158,14 @@
             "name": "SK디스커버리",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 65300.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 63600.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 58.1,
+            "score": 54.2,
             "targetWeightPct": 0.0,
             "ticker": "006120.KS"
           },
@@ -141,120 +175,103 @@
             "name": "한국화장품제조",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 15190.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 14420.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 58.1,
+            "score": 54.2,
             "targetWeightPct": 0.0,
             "ticker": "003350.KS"
           },
           {
             "decisionGrade": "제외",
             "maxWeightPct": 0.0,
-            "name": "보령",
+            "name": "넥센",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 9090.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 6290.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 57.5,
+            "score": 54.2,
             "targetWeightPct": 0.0,
-            "ticker": "003850.KS"
+            "ticker": "005720.KS"
           },
           {
             "decisionGrade": "제외",
             "maxWeightPct": 0.0,
-            "name": "천일고속",
+            "name": "한국알콜",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 201500.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 14050.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 57.4,
+            "score": 54.2,
             "targetWeightPct": 0.0,
-            "ticker": "000650.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "에스엠벡셀",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 2345.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 57.4,
-            "targetWeightPct": 0.0,
-            "ticker": "010580.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "에스원",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 103000.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 56.6,
-            "targetWeightPct": 0.0,
-            "ticker": "012750.KS"
+            "ticker": "017890.KQ"
           }
         ],
         "mediumTermCandidates": [
           {
             "decisionGrade": "제외",
             "maxWeightPct": 0.0,
-            "name": "롯데손해보험",
+            "name": "한미사이언스",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 2680.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 55900.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 77.7,
+            "score": 76.2,
+            "targetWeightPct": 0.0,
+            "ticker": "008930.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "롯데손해보험",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 2655.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 76.2,
             "targetWeightPct": 0.0,
             "ticker": "000400.KS"
           },
           {
             "decisionGrade": "제외",
             "maxWeightPct": 0.0,
-            "name": "아시아나항공",
+            "name": "한국화장품제조",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 8260.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 14420.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 77.1,
+            "score": 75.6,
             "targetWeightPct": 0.0,
-            "ticker": "020560.KS"
+            "ticker": "003350.KS"
           },
           {
             "decisionGrade": "제외",
@@ -262,33 +279,16 @@
             "name": "한국공항",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 108200.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 106500.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 75.9,
+            "score": 74.5,
             "targetWeightPct": 0.0,
             "ticker": "005430.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "에스원",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 103000.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 75.7,
-            "targetWeightPct": 0.0,
-            "ticker": "012750.KS"
           },
           {
             "decisionGrade": "제외",
@@ -296,32 +296,49 @@
             "name": "SK디스커버리",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 65300.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 63600.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 75.7,
+            "score": 74.2,
             "targetWeightPct": 0.0,
             "ticker": "006120.KS"
           },
           {
-            "decisionGrade": "관심",
-            "maxWeightPct": 6.0,
-            "name": "가온전선",
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "계룡건설",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 268500.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 28700.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 74.6,
-            "targetWeightPct": 4.0,
+            "score": 74.2,
+            "targetWeightPct": 0.0,
+            "ticker": "013580.KS"
+          },
+          {
+            "decisionGrade": "관망",
+            "maxWeightPct": 3.0,
+            "name": "가온전선",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 252000.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 73.2,
+            "targetWeightPct": 0.0,
             "ticker": "000500.KS"
           },
           {
@@ -330,71 +347,54 @@
             "name": "DB",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 2560.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 2570.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 74.2,
+            "score": 72.7,
             "targetWeightPct": 0.0,
             "ticker": "012030.KS"
           },
           {
-            "decisionGrade": "관망",
-            "maxWeightPct": 3.0,
-            "name": "삼양식품",
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "한진",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 1282000.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 21100.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 71.7,
+            "score": 72.5,
             "targetWeightPct": 0.0,
-            "ticker": "003230.KS"
+            "ticker": "002320.KS"
           },
           {
             "decisionGrade": "제외",
             "maxWeightPct": 0.0,
-            "name": "한국화장품제조",
+            "name": "아시아나항공",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 15190.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 8250.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 71.1,
+            "score": 71.4,
             "targetWeightPct": 0.0,
-            "ticker": "003350.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "삼진제약",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 19750.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 70.9,
-            "targetWeightPct": 0.0,
-            "ticker": "005500.KS"
+            "ticker": "020560.KS"
           }
         ],
         "mode": "live",
-        "payloadDigest": "sha256:18d791284c6a9beb59ad8107be13c21e646142c0a0248b675794b9f8c655214e",
+        "payloadDigest": "sha256:db57387d0cb20fd4e2400e7fe957bca5198d785f4bcdf86348537d7d049f0e74",
         "payloadKind": "compact",
         "shortTermCandidates": [],
         "snapshotDate": "2026-12-04",
@@ -419,10 +419,10 @@
               "success": 1
             },
             "KRX": {
-              "success": 4
+              "success": 2
             },
             "OpenDART": {
-              "success": 278
+              "success": 280
             },
             "SEC EDGAR": {
               "error": 1,
@@ -449,33 +449,33 @@
             "portfolioSignal": "분할 관찰",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 1291000.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 1253000.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 70.7,
+            "score": 71.2,
             "targetWeightPct": 4.0,
             "ticker": "000660.KS"
           },
           {
-            "decisionGrade": "관심",
-            "maxWeightPct": 6.0,
+            "decisionGrade": "관망",
+            "maxWeightPct": 3.0,
             "name": "가온전선",
-            "portfolioSignal": "분할 관찰",
+            "portfolioSignal": "보유 점검",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 268500.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 252000.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 68.0,
-            "targetWeightPct": 4.0,
+            "score": 66.7,
+            "targetWeightPct": 0.0,
             "ticker": "000500.KS"
           },
           {
@@ -485,16 +485,34 @@
             "portfolioSignal": "보유 점검",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 1282000.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 1263000.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 61.9,
+            "score": 61.2,
             "targetWeightPct": 0.0,
             "ticker": "003230.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "LS ELECTRIC",
+            "portfolioSignal": "제외",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 155700.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 52.8,
+            "targetWeightPct": 0.0,
+            "ticker": "010120.KS"
           },
           {
             "decisionGrade": "제외",
@@ -503,34 +521,16 @@
             "portfolioSignal": "제외",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 79600.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 76800.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 52.9,
+            "score": 52.8,
             "targetWeightPct": 0.0,
             "ticker": "007660.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "유한양행",
-            "portfolioSignal": "제외",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 79700.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 51.5,
-            "targetWeightPct": 0.0,
-            "ticker": "000100.KS"
           },
           {
             "decisionGrade": "제외",
@@ -539,16 +539,70 @@
             "portfolioSignal": "제외",
             "priceAnchor": {
               "currency": "KRW",
-              "latestClose": 2560.0,
-              "latestCloseDate": "2026-12-02",
+              "latestClose": 2570.0,
+              "latestCloseDate": "2026-12-04",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 51.5,
+            "score": 51.6,
             "targetWeightPct": 0.0,
             "ticker": "012030.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "한올바이오파마",
+            "portfolioSignal": "제외",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 62500.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 51.0,
+            "targetWeightPct": 0.0,
+            "ticker": "009420.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "한진",
+            "portfolioSignal": "제외",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 21100.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 50.9,
+            "targetWeightPct": 0.0,
+            "ticker": "002320.KS"
+          },
+          {
+            "decisionGrade": "제외",
+            "maxWeightPct": 0.0,
+            "name": "삼성전자",
+            "portfolioSignal": "제외",
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": 188800.0,
+              "latestCloseDate": "2026-12-04",
+              "source": "Yahoo Finance",
+              "stale": false
+            },
+            "riskGate": "Pass",
+            "riskLevel": "중간",
+            "score": 50.8,
+            "targetWeightPct": 0.0,
+            "ticker": "005930.KS"
           },
           {
             "decisionGrade": "제외",
@@ -558,78 +612,24 @@
             "priceAnchor": {
               "currency": "KRW",
               "latestClose": 410465.125,
-              "latestCloseDate": "2026-12-02",
+              "latestCloseDate": "2026-12-03",
               "source": "Yahoo Finance",
               "stale": false
             },
             "riskGate": "Pass",
             "riskLevel": "중간",
-            "score": 51.4,
+            "score": 50.7,
             "targetWeightPct": 0.0,
             "ticker": "011810.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "한올바이오파마",
-            "portfolioSignal": "제외",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 60200.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 51.3,
-            "targetWeightPct": 0.0,
-            "ticker": "009420.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "한국공항",
-            "portfolioSignal": "제외",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 108200.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 51.3,
-            "targetWeightPct": 0.0,
-            "ticker": "005430.KS"
-          },
-          {
-            "decisionGrade": "제외",
-            "maxWeightPct": 0.0,
-            "name": "한국화장품제조",
-            "portfolioSignal": "제외",
-            "priceAnchor": {
-              "currency": "KRW",
-              "latestClose": 15190.0,
-              "latestCloseDate": "2026-12-02",
-              "source": "Yahoo Finance",
-              "stale": false
-            },
-            "riskGate": "Pass",
-            "riskLevel": "중간",
-            "score": 51.2,
-            "targetWeightPct": 0.0,
-            "ticker": "003350.KS"
           }
         ],
         "version": 20
       },
-      "payloadDigest": "sha256:18d791284c6a9beb59ad8107be13c21e646142c0a0248b675794b9f8c655214e",
+      "payloadDigest": "sha256:db57387d0cb20fd4e2400e7fe957bca5198d785f4bcdf86348537d7d049f0e74",
       "payloadKind": "compact",
       "snapshotDate": "2026-12-04",
       "topName": "SK하이닉스",
-      "topScore": 70.7,
+      "topScore": 71.2,
       "topTicker": "000660.KS"
     },
     {
