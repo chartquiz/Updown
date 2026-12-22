@@ -1,6 +1,114 @@
 {
-  "lastUpdatedAt": "2026-12-21T00:55:30.285618+00:00",
+  "lastUpdatedAt": "2026-12-22T02:47:20.990226+00:00",
   "snapshots": [
+    {
+      "createdAt": "2026-12-22T11:47:04.529306+09:00",
+      "id": 215,
+      "mode": "live",
+      "payload": {
+        "audit": {
+          "createdAt": "2026-12-22T11:47:04.529306+09:00",
+          "createdAtTimezone": "Asia/Seoul",
+          "gitCommit": "a119015cd7a2b47c813ffce5c18b5d25cee7db00",
+          "gitDirty": true,
+          "modelVersion": "stock-recommender/0.1.0",
+          "runId": "50957060692"
+        },
+        "benchmarks": [
+          {
+            "priceAnchor": {
+              "currency": "USD",
+              "latestClose": null,
+              "latestCloseDate": null,
+              "source": null,
+              "stale": false
+            },
+            "ticker": "SPY"
+          },
+          {
+            "priceAnchor": {
+              "currency": "USD",
+              "latestClose": null,
+              "latestCloseDate": null,
+              "source": null,
+              "stale": false
+            },
+            "ticker": "QQQ"
+          },
+          {
+            "priceAnchor": {
+              "currency": "KRW",
+              "latestClose": null,
+              "latestCloseDate": null,
+              "source": null,
+              "stale": false
+            },
+            "ticker": "^KS11"
+          }
+        ],
+        "createdAt": "2026-12-22T11:47:04.529306+09:00",
+        "createdAtDisplay": "2026-12-22 11:47:04",
+        "createdAtTimezone": "Asia/Seoul",
+        "longTermCandidates": [],
+        "mediumTermCandidates": [],
+        "mode": "live",
+        "payloadDigest": "sha256:4ea902142e81ad472a7e1cc3a274dc6d0a8dfda7801241acdda5b41e605cf09d",
+        "payloadKind": "compact",
+        "shortTermCandidates": [],
+        "snapshotDate": "2026-12-22",
+        "snapshotQuality": {
+          "backtestEligible": false,
+          "benchmarkAnchorCoveragePct": 0.0,
+          "exclusionReasons": [
+            "priceAnchorCoverageBelow80",
+            "benchmarkAnchorCoverageBelow100"
+          ],
+          "fundamentalSourceCoveragePct": 0,
+          "priceAnchorCoveragePct": 0,
+          "sourceErrorCount": 61,
+          "sourceStaleCount": 0
+        },
+        "sourceEventSummary": {
+          "bySource": {
+            "ECOS": {
+              "success": 1
+            },
+            "FRED": {
+              "success": 6
+            },
+            "Google News": {
+              "success": 1
+            },
+            "OpenDART": {
+              "error": 1
+            },
+            "SEC EDGAR": {
+              "error": 1,
+              "warning": 2
+            },
+            "Yahoo Finance": {
+              "error": 59
+            }
+          },
+          "byStatus": {
+            "error": 61,
+            "success": 8,
+            "warning": 2
+          },
+          "errorCount": 61,
+          "staleCount": 0,
+          "total": 71
+        },
+        "stocks": [],
+        "version": 20
+      },
+      "payloadDigest": "sha256:4ea902142e81ad472a7e1cc3a274dc6d0a8dfda7801241acdda5b41e605cf09d",
+      "payloadKind": "compact",
+      "snapshotDate": "2026-12-22",
+      "topName": null,
+      "topScore": null,
+      "topTicker": null
+    },
     {
       "createdAt": "2026-12-21T09:33:29.089576+09:00",
       "id": 214,
